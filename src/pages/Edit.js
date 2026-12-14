@@ -5,7 +5,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { useNavigate, useParams } from "react-router-dom";
 import { useEffect, useRef, useState } from "react";
 import GridButton from "../components/elements/GridButton";
-import { sendToken, userSlice } from "../redux/modules/user";
+import { userSlice } from "../redux/modules/user";
 import { setPreview } from "../redux/modules/image";
 import { editPostDB } from "../redux/modules/post";
 
